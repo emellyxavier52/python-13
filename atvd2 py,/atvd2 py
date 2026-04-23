@@ -1,0 +1,11 @@
+# Validando idade (apenas numeros positivos)
+numero = -1
+
+while numero < 0:
+    numero = int(input("Digite sua número positivo: "))
+    if numero < 0:
+        print("número negativo! Digite um numero positivo") 
+    else :
+        print("ERRO!o número não pode ser negativo")
+    
+print(f"número: {numero}")

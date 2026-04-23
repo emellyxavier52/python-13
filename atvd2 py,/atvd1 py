@@ -1,0 +1,8 @@
+# Exercicio 3: Menu com validacao
+while True:
+        try:
+            numero = int(imput("Digite um numero inteiro: "))
+            break  #sai do loop se for válido
+        except ValueError:
+          print("ERRO! digite apenas números inteiros") 
+        print(f"número digitado: {numero}")
